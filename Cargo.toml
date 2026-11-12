@@ -4,3 +4,9 @@ resolver = "2"
 
 [profile.release]
 debug = false
+
+[profile.dev]
+# Incremental builds filled target/ with tens of GB of session folders
+# across these workspaces. Off: rebuilds are a little slower, but the
+# cache stays sane.
+incremental = false
